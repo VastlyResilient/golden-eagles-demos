@@ -1,0 +1,66 @@
+/* light scenes in the logo's own colours (replaces the dark photo grounds) */
+/* opening: the name and the phone sit on warm plaster that melts into the bright room */
+#s1{background:#1a559f}
+.dim,.stage .dim{background:linear-gradient(180deg,#fde9ca 0,#fde9ca 24%,rgba(253,233,202,.82) 37%,rgba(253,233,202,0) 64%)}
+.word{color:#b02c06}
+.proof{color:var(--ink)}
+.phone{background:#fff;color:var(--ink);border:1px solid rgba(23,19,14,.12);box-shadow:0 0 0 7px rgba(255,255,255,.5),0 34px 70px rgba(74,42,10,.34)}
+.notch{background:#17130e}
+.opt{background:#f7efe1}.opt:has(input:checked){background:#ffd48a}
+.tick{border-color:rgba(23,19,14,.4)}.tick:before{background:#b02c06}.tick .i{color:#fff}
+.send{background:#17130e;color:#fff}
+@media(min-width:1024px){.stage .dim{background:linear-gradient(90deg,#fde9ca 0,rgba(253,233,202,.95) 28%,rgba(253,233,202,0) 41%),linear-gradient(180deg,#fde9ca 0,#fde9ca 28%,rgba(253,233,202,.6) 38%,rgba(253,233,202,0) 56%)}}
+
+/* one basement: paper with three tabs, cold blue to warm gold, beside a clear photo */
+#basement{color:var(--ink);background:var(--page)}#s2{background:var(--page)}
+.b,.cold,.warm{inset:0 42% 0 0}
+.stage .b img{object-position:14% 50%}
+.b3{clip-path:circle(0 at 40% 60%)}
+.cold{background:rgba(60,120,220,.26)}.warm{background:radial-gradient(circle at 40% 60%,rgba(255,170,60,.34),rgba(255,140,30,.1) 45%,rgba(255,120,20,0) 72%)}
+.bh{left:62%;right:max(30px,calc(50% - 650px))}
+.by{color:#5d5247}
+.caps{margin-top:30px;display:grid;gap:8px;font-size:23px}
+.caps li,.caps li.on{padding:15px 20px 16px;border-radius:16px;opacity:1;transform:none;border:1px solid rgba(23,19,14,.18);color:#5d5247;position:relative;overflow:hidden;transition:color .4s}
+.caps li:before{content:"";position:absolute;inset:0;left:0;top:0;width:auto;height:auto;border-radius:0;z-index:-1;transform:scaleX(0);transform-origin:0 50%;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.caps{position:relative;z-index:0}.caps li{z-index:0}
+.caps li:nth-child(1):before{background:#a9c8ff}.caps li:nth-child(2):before{background:#ffe0ad}.caps li:nth-child(3):before{background:#f3a02a}
+.caps li.on{color:var(--ink);border-color:transparent}.caps li.on:before{transform:none}
+
+/* the call: the ground changes colour with each line */
+#how{color:var(--ink);background:var(--page)}#s3{background:#a9c8ff}
+.tone{position:absolute;inset:0;opacity:0;transition:opacity .8s}.tone.on{opacity:1}
+.t1{background:#a9c8ff}.t2{background:#ffe0ad}.t3{background:#f6b04a}.t4{background:var(--page)}
+.beat .lic{color:#17398f}
+.van:after{display:none!important}
+
+/* closing: a gold panel, words on the gold, photo beside them */
+.panel{background:#f3a02a;color:var(--ink);display:grid;grid-template-columns:1.25fr 1fr;height:min(760px,92svh)}
+.end{position:static;text-align:left;align-self:center;padding:60px 30px 60px max(44px,calc(50vw - 600px))}
+.huge{font-size:clamp(56px,7.4vw,118px)}
+.end .pair{justify-content:flex-start;flex-wrap:wrap}
+.dark{background:#17130e;color:#fff}.line{border:2px solid #17130e;color:#17130e}
+.cphoto{position:relative;overflow:hidden}.panel .cphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:22% 50%}
+
+@media(max-width:1023px){
+ .b,.cold,.warm{inset:var(--split) 0 0 0}.stage .b img{object-position:50% 78%}
+ #basement{--split:510px}
+ .b3{clip-path:circle(0 at 30% 45%)}.warm{background:radial-gradient(circle at 30% 45%,rgba(255,170,60,.34),rgba(255,140,30,.1) 50%,rgba(255,120,20,0) 80%)}
+ .bh{left:44px;right:44px}
+ .caps{grid-template-columns:1fr;font-size:21px}
+ .said,.js .said{position:absolute;left:-44px;right:-44px;bottom:0;margin:0;background:#fff;padding:18px 44px 20px;border-radius:22px 22px 0 0;box-shadow:0 160px 0 #fff}
+ .js .said:not(.in){transform:translateY(100%);opacity:0}
+ .van{height:calc(100svh - 424px)}.van img{object-position:24% 100%}
+}
+@media(min-width:768px) and (max-width:1023px){.panel{height:min(620px,60svh)}.end{padding-left:44px}.huge{font-size:66px}.phone{top:calc(94svh - 470px)}}
+@media(max-width:767px){
+ .stage .dim{background:linear-gradient(180deg,#fde9ca 0,#fde9ca 26%,rgba(253,233,202,.8) 38%,rgba(253,233,202,0) 60%)}
+ #basement{--split:372px}
+ .bh{left:20px;right:20px;padding-top:92px}.bh h2{font-size:34px}.by{margin-top:5px}
+ .caps{margin-top:12px;gap:6px;font-size:18px}.caps li,.caps li.on{padding:9px 14px 10px;border-radius:12px}
+ .said,.js .said{left:-20px;right:-20px;padding:14px 20px 16px}.said blockquote{font-size:19px}.said .who{margin-top:3px}
+ .van{height:calc(100svh - 326px)}
+ #how .lab{top:calc(100svh - 332px)}.beat{padding-top:calc(100svh - 298px)}
+ .panel{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:88svh}
+ .end{padding:44px 22px 28px}.huge{font-size:14.2vw;margin-bottom:22px}.end .btn{padding:0 18px}
+}
+@media(max-width:767px) and (max-height:740px){.bh{padding-top:86px}#basement{--split:356px}.bh h2{font-size:32px}}

@@ -1,0 +1,50 @@
+/* reviews: paper that slides over the end of the night scene */
+#reviews{background:#f6f2ea;color:#17130e;padding:0;margin-top:-1px;scroll-margin-top:62px}
+#reviews blockquote,#reviews p{text-wrap:pretty}
+#reviews .hq{text-wrap:balance}#reviews h2{grid-column:auto;margin:0}
+.hq{font-family:"Stack Sans Headline","Google Sans Flex",system-ui,sans-serif;font-weight:500;letter-spacing:-.015em}
+#nine{padding-top:120px}
+@media(max-width:767px){#nine{padding-top:84px}}
+
+/* 2. the tab stack: five panels in the logo's own colours, each sliding over the last and leaving its tab showing */
+.v2{--tab:58px;--top:112px;padding-bottom:0!important}
+.th{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding:100px max(30px,calc(50% - 600px)) 54px}
+#reviews.v2 .th h2{font-size:clamp(46px,6.4vw,96px);line-height:.98;letter-spacing:-.03em;max-width:9.5em}
+.th a{display:inline-flex;align-items:center;gap:8px;min-height:48px;font-size:18px;white-space:nowrap;border-bottom:2px solid #ef8e00}
+.th a .i{color:#b84a00}
+.stack{padding:0 max(14px,calc(50% - 690px)) 14px}
+.tp{position:sticky;top:calc(var(--top) + var(--n)*var(--tab));height:calc(100svh - var(--top) - 4*var(--tab) - 14px);min-height:430px;border-radius:26px;overflow:hidden;overflow:clip;display:grid;grid-template-rows:var(--tab) 1fr;box-shadow:0 -1px 0 rgba(23,19,14,.12),0 -14px 34px rgba(23,19,14,.1);margin-bottom:26px}
+.tp:last-child{margin-bottom:0}
+.tab{display:flex;justify-content:space-between;align-items:center;padding:0 30px;font-size:18px;border-bottom:1px solid var(--l)}
+.tab span{display:flex;align-items:center;gap:10px;font-weight:600}.tab .i{width:22px;height:22px;stroke-width:1.9}.tab b{font-weight:500}
+.ti{display:grid;grid-template-columns:1.35fr 1fr;min-height:0;position:relative}
+.tq{padding:34px 40px 30px 30px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;position:relative;z-index:1}
+.v2 .hq{font-size:clamp(38px,min(4.5vw,7.6svh),70px);line-height:1.02;letter-spacing:-.028em}.v2 em{font-style:normal;color:var(--e)}
+.v2 .rq{font-size:20px;line-height:1.42;margin-top:20px;max-width:30em}
+.tq figcaption{font-size:16px;padding-top:12px}
+.tp.red{--l:rgba(255,255,255,.3);--e:#ffc562;background:#b02c06;color:#fff}
+.tp.gold{--l:rgba(23,19,14,.24);--e:#7c1f00;background:#f3a02a}
+.tp.cream{--l:rgba(23,19,14,.16);--e:#b02c06;background:#ffe9c9}
+.sky{--l:rgba(10,17,64,.2);--e:#17398f}
+.tp.sky{position:sticky;inset:auto;top:calc(var(--top) + var(--n)*var(--tab));background:#a9c8ff}
+.tp.white{--l:rgba(23,19,14,.16);--e:#17398f;background:#fff}
+.ts{position:relative;min-height:0;overflow:hidden}.ts>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gold .ts>img{object-position:50% 72%}
+.ts>figcaption{position:absolute;right:0;bottom:0;background:inherit;background-color:#fff;color:#17130e;font-size:15px;padding:8px 14px;border-radius:14px 0 0 0}
+.wing{position:absolute;right:-6%;top:-14%;height:150%;width:auto;max-width:none}
+.cream .wing{right:-2%;top:6%;height:88%}
+.two{padding:26px 30px 24px 0}.two .pairp{display:grid;grid-template-columns:1fr 1fr;gap:12px;height:100%}.pairp figure{display:flex;flex-direction:column;min-height:0}.pairp img{flex:1;min-height:0;width:100%;object-fit:cover;object-position:50% 25%;border-radius:12px}.pairp figcaption{font-size:16px;font-weight:600;padding-top:8px}
+@media(max-width:1023px){.v2{--top:96px}.tq{padding:26px 24px}}
+@media(max-width:767px){
+ .v2{--tab:46px;--top:84px}
+ .th{display:block;padding:44px 20px 30px}#reviews.v2 .th h2{font-size:min(12vw,50px)}.th a{margin-top:14px;font-size:17px}
+ .stack{padding:0 8px 8px}
+ .tp{border-radius:20px;min-height:392px;height:calc(100svh - var(--top) - 4*var(--tab) - 8px);margin-bottom:18px}
+ .tab{padding:0 16px;font-size:16px}.tab span{gap:8px}.tab .i{width:20px;height:20px}
+ .ti{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+ .tq{padding:18px 16px 14px}.v2 .hq{font-size:30px;line-height:1.05}.v2 .rq{font-size:16px;line-height:1.38;margin-top:10px}.tq figcaption{font-size:15px;padding-top:8px}
+ .red .tq,.cream .tq{grid-row:1/3}.red .hq,.cream .hq{font-size:min(10.4vw,42px)}.red .rq,.cream .rq{font-size:18px;margin-top:16px}
+ .red .wing{right:-46%;top:18%;height:104%}.cream .wing{right:-14%;top:auto;bottom:-24%;height:54%;opacity:.9}
+ .gold .ts>img{object-position:50% 93%}.two{padding:0 16px 12px}.pairp img{object-position:50% 20%}
+}
+@media(max-width:767px) and (min-height:800px){.v2 .hq{font-size:36px}.v2 .rq{font-size:18px}.red .hq,.cream .hq{font-size:min(12vw,50px)}}
